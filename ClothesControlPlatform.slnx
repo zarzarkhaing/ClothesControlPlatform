@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Clothes.DatabaseFirst/Clothes.DatabaseFirst.csproj" />
+  <Project Path="ClothesControlPlatform/ClothesControlPlatform.csproj" />
+</Solution>
